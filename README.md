@@ -10,9 +10,9 @@ This project analyses recycling rate changes across England.
 
 ## Tools
 - Python
+- Numpy
 - Pandas
 - Matplotlib
-- SQL
 
 ## Dataset
 The dataset contains recycling information from English cities.
