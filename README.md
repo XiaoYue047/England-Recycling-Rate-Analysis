@@ -4,9 +4,10 @@
 This project analyses recycling rate changes across England.
 
 ## Objectives
-- Compare recycling rates among different areas
-- Explore trends over time
-- Identify factors related to recycling performance
+- Explore trends in recycling rates across 9 regions of England
+- Compare recycling ratesbetween London and England
+- Create a function to search the change in London borough recycling rates.
+- Show the boroughs with the highest and lowest recycling rates in each year.
 
 ## Tools
 - Python
